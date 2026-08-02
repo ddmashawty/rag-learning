@@ -1,0 +1,7 @@
+本项目用于学习如何从零实现一个本地 RAG 系统。
+
+项目首先使用纯 Python 和 PyMilvus 手动实现完整链路，以便理解文档读取、文本切块、Embedding、向量入库和相似度检索。
+
+手写版本完成后，再使用 LangChain 重构相同功能，观察 LangChain 对文档加载、文本切块、向量数据库和 Retriever 的封装。
+
+项目使用 Docker 中的 Milvus 作为向量数据库。
